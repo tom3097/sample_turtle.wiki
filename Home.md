@@ -6,6 +6,8 @@ sample_turtle to pakiet zawierający implementację węzła pozwalającego na st
 
 ## Mechanizm komunikacji
 
+[[https://github.com/tom3097/sample_turtle/blob/master/static/rosgraph.png|alt=rosgraph.jpg]]
+
 Mechanizm komunikacji jest prosty i przedstawiony został na schemacie powyżej. Węzeł sample talker publikuje wiadomości, które następnie odbierane są przez węzeł turtle1.
 
 ## Sposób uruchomienia
