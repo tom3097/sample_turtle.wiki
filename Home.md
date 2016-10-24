@@ -24,7 +24,9 @@ Kolejnym krokiem jest ponowne zbudowanie katalogu roboczego (ponieważ dodany zo
 
 <code>
 catkin_make
+</code>
 
+<code>
 . ~/catkin_ws/devel/setup.bash
 </code>
 
