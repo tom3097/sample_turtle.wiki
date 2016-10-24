@@ -1,6 +1,4 @@
-Welcome to the sample_turtle wiki!
-
-### Witaj na wiki do sample_turtle!
+# Witaj na wiki do sample_turtle!
 
 ## Opis ogólny
 
